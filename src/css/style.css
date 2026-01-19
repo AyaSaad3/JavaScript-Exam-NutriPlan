@@ -1,0 +1,55 @@
+.loading {
+  display:none
+}
+
+#meal-details {
+  display: none;
+}
+
+#products-section {
+  display: none;
+}
+
+#foodlog-section {
+  display: none;
+}
+
+.swal2-footer {
+  margin: 0;
+  padding: 0;
+  border: none;
+  color: rgb(42, 166, 104);
+  font-weight: bold;
+}
+
+#message-modal {
+    background-color: blue;
+    width: 250px;
+}
+
+#message-modal-product {
+    background-color: rgb(42, 166, 104);
+    width: 500px;
+}
+
+#message-modal,
+#message-modal-product {
+  padding: 15px 0 15px 0;
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  position: absolute;
+  z-index: 9999;
+  left: 100%;
+  transform: translateX(-100%);
+  display: none;
+}
+
+#message-modal #message-title,
+#message-modal-product #message-title {
+  padding-left: 0;
+  padding-right: 0;
+  font-size: 18px;
+}
